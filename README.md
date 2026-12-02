@@ -2,7 +2,7 @@
 
 Capstone project for the **Build Fellowship — Structural Design Optimization for Metal Additive Manufacturing** program (completed August 24, 2026). This project models, structurally analyzes, and topology-optimizes a lightweight bicycle stem for metal additive manufacturing.
 
-**Full Presentation Deck:** [`Spencer W. final presentation structural design optimization fellowship.pdf`](./Spencer%20W.%20final%20presentation%20structural%20design%20optimization%20fellowship.pdf)
+**Full Presentation Deck:** [`Spencer W. final presentation structural design optimization fellowship.pdf`](https://github.com/spencerw50/bicycle-stem-topology-optimization/blob/main/bicycle-stem-topology-optimization-results.pdf)
 
 ---
 
