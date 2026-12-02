@@ -2,7 +2,7 @@
 
 Capstone project for the **Build Fellowship — Structural Design Optimization for Metal Additive Manufacturing** program (completed August 24, 2026). This project models, structurally analyzes, and topology-optimizes a lightweight bicycle stem for metal additive manufacturing.
 
-📄 **Full Presentation Deck:** [`Spencer W. final presentation structural design optimization fellowship.pdf`](./Spencer%20W.%20final%20presentation%20structural%20design%20optimization%20fellowship.pdf) *(update filename if different in your repo)*
+**Full Presentation Deck:** [`Spencer W. final presentation structural design optimization fellowship.pdf`](./Spencer%20W.%20final%20presentation%20structural%20design%20optimization%20fellowship.pdf)
 
 ---
 
@@ -18,7 +18,7 @@ Capstone project for the **Build Fellowship — Structural Design Optimization f
 ## Design & Engineering Workflow
 
 1. **Baseline CAD & Geometry (`Fusion 360`):**
-   * Modeled a 90 mm stem with a **6°** angular offset, **31.8 mm** handlebar clamp diameter, and **28.6 mm** steerer tube clamp diameter, inspired by the Ritchey Classic C220 84D stem and designed around M5 clamp bolts.
+   * Modeled a 90 mm stem with a **6°** angular offset, **31.8 mm** handlebar clamp diameter, and **28.6 mm** steerer tube clamp diameter, inspired by the Ritchey Classic C220 84D stem and designed around M5 clamp bolts. I chose this particular part as I currently have it on my bicycle, so trying a real print of my final optimized component would be feasible.
 2. **Material Trade-Off & FEA (`Altair Inspire`):**
    * Evaluated **AlSi10Mg**, **316L Stainless Steel**, and **Ti6Al4V** under extreme rider load cases with the steerer clamp fixed, selecting **AlSi10Mg** for its strength-to-cost balance.
 3. **Topology Optimization & PolyNURBS Reconstruction:**
